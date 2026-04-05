@@ -2,4 +2,22 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
+
+        //Task 1
+
+        String firstName = "Ivan";
+        String middleName = "Ivanovich";
+        String lastName = "Ivanov";
+        String fullName = "";
+
+        fullName = lastName + " " + firstName +" " + middleName;
+        System.out.println( "Ф.И.О. сотрудника —  " + fullName);
+
+        //Task 2
+        System.out.println("Ф.И.О. сотрудника —  " + fullName.toUpperCase());
+
+        //Task 3
+        fullName = "Иванов Семён Семёнович";
+        System.out.println("Ф.И.О. сотрудника —  " + fullName.replace('ё', 'е'));
+    }
 }
